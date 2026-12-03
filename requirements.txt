@@ -1,0 +1,7 @@
+spotipy==2.26.0
+ytmusicapi==1.12.4
+rapidfuzz==3.14.7
+python-dotenv==1.2.4
+pandas==3.1.2
+tqdm==4.70.1
+requests

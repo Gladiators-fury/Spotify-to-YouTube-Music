@@ -1,0 +1,44 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Authentication files and tokens
+auth/
+.cache
+.cache-*
+browser.json
+spotify_token.json
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Personal music data and transfer reports
+data/
+*.csv
+
+# Debugging and search results
+debug_results.txt
+manual_results.txt
+*.log
+*.tmp
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Testing and build files
+.pytest_cache/
+build/
+dist/
